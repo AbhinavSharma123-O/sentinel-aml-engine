@@ -1,0 +1,143 @@
+{
+  "version": "1.0",
+  "architecture": "CalibratedStackingClassifier(GBM+RF\u2192LogReg)",
+  "feature_names": [
+    "velocity_60s",
+    "total_volume_60s",
+    "avg_amount_60s",
+    "peak_amount_60s",
+    "betweenness_score",
+    "suspicious_pii_links",
+    "node_degree",
+    "is_hub",
+    "is_bridge",
+    "graph_score",
+    "count_24h",
+    "unique_receivers",
+    "channel_diversity",
+    "pattern_count",
+    "cross_border_flag",
+    "peak_to_avg_ratio",
+    "volume_per_receiver",
+    "pii_per_degree",
+    "velocity_24h_ratio",
+    "graph_velocity_interaction"
+  ],
+  "optimal_threshold": 0.8918266474964104,
+  "metrics": {
+    "cv_roc_auc_mean": 0.9999965034965035,
+    "cv_roc_auc_std": 6.9930069930279615e-06,
+    "cv_avg_prec_mean": 0.99997668997669,
+    "holdout_roc_auc": 1.0,
+    "holdout_avg_prec": 1.0,
+    "optimal_precision": 1.0,
+    "optimal_recall": 1.0
+  },
+  "feature_importance": [
+    {
+      "feature": "graph_velocity_interaction",
+      "importance": 0.01697261072261073,
+      "std": 0.0014612016216982277
+    },
+    {
+      "feature": "graph_score",
+      "importance": 0.0018499417249417357,
+      "std": 0.0009155044112418045
+    },
+    {
+      "feature": "volume_per_receiver",
+      "importance": 0.001559731934731919,
+      "std": 0.0006091469290736185
+    },
+    {
+      "feature": "count_24h",
+      "importance": 0.00023426573426573358,
+      "std": 0.0001559181828077007
+    },
+    {
+      "feature": "channel_diversity",
+      "importance": 3.2925407925380826e-05,
+      "std": 3.2973076453222636e-05
+    },
+    {
+      "feature": "unique_receivers",
+      "importance": 2.884615384614412e-05,
+      "std": 1.9856322887417366e-05
+    },
+    {
+      "feature": "peak_to_avg_ratio",
+      "importance": 5.827505827508498e-06,
+      "std": 8.544800873316728e-06
+    },
+    {
+      "feature": "pattern_count",
+      "importance": 2.9137529137394464e-06,
+      "std": 5.2122796678100685e-06
+    },
+    {
+      "feature": "suspicious_pii_links",
+      "importance": 2.331002330987116e-06,
+      "std": 5.013010062352885e-06
+    },
+    {
+      "feature": "velocity_60s",
+      "importance": 5.827505827449287e-07,
+      "std": 2.1804530225743817e-06
+    },
+    {
+      "feature": "total_volume_60s",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "avg_amount_60s",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "peak_amount_60s",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "betweenness_score",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "node_degree",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "is_hub",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "is_bridge",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "cross_border_flag",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "pii_per_degree",
+      "importance": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "velocity_24h_ratio",
+      "importance": 0.0,
+      "std": 0.0
+    }
+  ],
+  "class_map": {
+    "0": "BENIGN",
+    "1": "AML"
+  },
+  "n_training_samples": 4040
+}

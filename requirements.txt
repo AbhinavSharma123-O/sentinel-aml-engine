@@ -1,0 +1,8 @@
+faker
+pandas
+networkx
+neo4j
+fastapi
+uvicorn
+redis
+python-dotenv
